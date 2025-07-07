@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flight Delay Chance Checker</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2em; }
+    label, select, button { margin: 0.5em 0; display: block; }
+    .result { margin-top: 1.5em; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Check Flight Delay Chance</h1>
+  <form id="delayForm">
+    <label for="day">Day of the Week:</label>
+    <select id="day" name="day" required>
+      <option value="0">Monday</option>
+      <option value="1">Tuesday</option>
+      <option value="2">Wednesday</option>
+      <option value="3">Thursday</option>
+      <option value="4">Friday</option>
+      <option value="5">Saturday</option>
+      <option value="6">Sunday</option>
+    </select>
+    <label for="airport">Airport:</label>
+    <select id="airport" name="airport" required>
+      <option value="">Loading airports...</option>
+    </select>
+    <button type="submit">Check Delay Chance</button>
+  </form>
+  <div class="result" id="result"></div>
+  <script>
+    // Fetch airport list from API
+    fetch('/airports')
+      .then(res => res.json())
+      .then(data => {
+        const airportSelect = document.getElementById('airport');
+        airportSelect.innerHTML = '';
+        data.airports.forEach(airport => {
+          const opt = document.createElement('option');
+          opt.value = airport.airport_id;
+          opt.textContent = airport.airport_name + ' (' + airport.airport_id + ')';
+          airportSelect.appendChild(opt);
+        });
+      });
+
+    document.getElementById('delayForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const day = document.getElementById('day').value;
+      const airport = document.getElementById('airport').value;
+      const resultDiv = document.getElementById('result');
+      resultDiv.textContent = 'Loading...';
+      fetch(`/predict?day_of_week=${day}&airport_id=${airport}`)
+        .then(res => res.json())
+        .then(data => {
+          if (data.delay_chance !== undefined) {
+            resultDiv.textContent = `Chance of delay: ${(data.delay_chance * 100).toFixed(1)}% (Confidence: ${(data.confidence * 100).toFixed(1)}%)`;
+          } else {
+            resultDiv.textContent = 'No prediction available.';
+          }
+        })
+        .catch(() => {
+          resultDiv.textContent = 'Error contacting server.';
+        });
+    });
+  </script>
+</body>
+</html>
