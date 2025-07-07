@@ -1,72 +1,71 @@
-# This file contains a mapping of airport IDs to airport names from the flights dataset.
-# Format: AirportID,AirportName
-15304,Tampa International
-14747,Seattle/Tacoma International
-13931,Norfolk International
-13796,Metropolitan Oakland International
-12264,Washington Dulles International
-13930,Chicago O'Hare International
-12892,Los Angeles International
-13204,Orlando International
-10821,Baltimore/Washington International Thurgood Marshall
-14107,Phoenix Sky Harbor International
-12889,McCarran International
-12191,William P Hobby
-11292,Denver International
-11433,Detroit Metro Wayne County
-13871,Eppley Airfield
-14893,Sacramento International
-10397,Hartsfield-Jackson Atlanta International
-14869,Salt Lake City International
-10721,Logan International
-12266,George Bush Intercontinental/Houston
-14683,San Antonio International
-14771,San Francisco International
-13487,Minneapolis-St Paul International
-13198,Kansas City International
-11057,Charlotte Douglas International
-11066,Port Columbus International
-11042,Cleveland-Hopkins International
-11618,Newark Liberty International
-10693,Nashville International
-14100,Philadelphia International
-10529,Bradley International
-13891,Ontario International
-11259,Dallas Love Field
-14679,San Diego International
-14843,Luis Munoz Marin International
-14057,Portland International
-12954,Long Beach Airport
-12953,LaGuardia
-12339,Indianapolis International
-11298,Dallas/Fort Worth International
-10792,Buffalo Niagara International
-14831,Norman Y. Mineta San Jose International
-14122,Pittsburgh International
-13232,Chicago Midway International
-13303,Miami International
-14908,John Wayne Airport-Orange County
-12478,John F. Kennedy International
-10800,Bob Hope
-13495,Louis Armstrong New Orleans International
-14524,Richmond International
-11697,Fort Lauderdale-Hollywood International
-13342,General Mitchell International
-14570,Reno/Tahoe International
-10423,Austin - Bergstrom International
-15016,Lambert-St. Louis International
-10140,Albuquerque International Sunport
-11278,Ronald Reagan Washington National
-12451,Jacksonville International
-15376,Tucson International
-14307,Theodore Francis Green State
-10299,Ted Stevens Anchorage International
-13851,Will Rogers World
-12173,Honolulu International
-11193,Cincinnati/Northern Kentucky International
-14027,Palm Beach International
-14492,Raleigh-Durham International
-14635,Southwest Florida International
-13244,Memphis International
-13830,Kahului Airport
-14730,Louisville International-Standiford Field
+AirportID,AirportName
+10140.0,Albuquerque International Sunport
+10299.0,Ted Stevens Anchorage International
+10397.0,Hartsfield-Jackson Atlanta International
+10423.0,Austin - Bergstrom International
+10529.0,Bradley International
+10693.0,Nashville International
+10721.0,Logan International
+10792.0,Buffalo Niagara International
+10800.0,Bob Hope
+10821.0,Baltimore/Washington International Thurgood Marshall
+11042.0,Cleveland-Hopkins International
+11057.0,Charlotte Douglas International
+11066.0,Port Columbus International
+11193.0,Cincinnati/Northern Kentucky International
+11259.0,Dallas Love Field
+11278.0,Ronald Reagan Washington National
+11292.0,Denver International
+11298.0,Dallas/Fort Worth International
+11433.0,Detroit Metro Wayne County
+11618.0,Newark Liberty International
+11697.0,Fort Lauderdale-Hollywood International
+12173.0,Honolulu International
+12191.0,William P Hobby
+12264.0,Washington Dulles International
+12266.0,George Bush Intercontinental/Houston
+12339.0,Indianapolis International
+12451.0,Jacksonville International
+12478.0,John F. Kennedy International
+12889.0,McCarran International
+12892.0,Los Angeles International
+12953.0,LaGuardia
+12954.0,Long Beach Airport
+13198.0,Kansas City International
+13204.0,Orlando International
+13232.0,Chicago Midway International
+13244.0,Memphis International
+13303.0,Miami International
+13342.0,General Mitchell International
+13487.0,Minneapolis-St Paul International
+13495.0,Louis Armstrong New Orleans International
+13796.0,Metropolitan Oakland International
+13830.0,Kahului Airport
+13851.0,Will Rogers World
+13871.0,Eppley Airfield
+13891.0,Ontario International
+13930.0,Chicago O'Hare International
+13931.0,Norfolk International
+14027.0,Palm Beach International
+14057.0,Portland International
+14100.0,Philadelphia International
+14107.0,Phoenix Sky Harbor International
+14122.0,Pittsburgh International
+14307.0,Theodore Francis Green State
+14492.0,Raleigh-Durham International
+14524.0,Richmond International
+14570.0,Reno/Tahoe International
+14635.0,Southwest Florida International
+14679.0,San Diego International
+14683.0,San Antonio International
+14730.0,Louisville International-Standiford Field
+14747.0,Seattle/Tacoma International
+14771.0,San Francisco International
+14831.0,Norman Y. Mineta San Jose International
+14843.0,Luis Munoz Marin International
+14869.0,Salt Lake City International
+14893.0,Sacramento International
+14908.0,John Wayne Airport-Orange County
+15016.0,Lambert-St. Louis International
+15304.0,Tampa International
+15376.0,Tucson International
